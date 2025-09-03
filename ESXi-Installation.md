@@ -17,4 +17,4 @@ Then made sure that my DNS suffix was cyber.local. <br>
 <img width="913" height="689" alt="{9839AB5B-71F3-4AD2-8E3D-E44866D43D41}" src="https://github.com/user-attachments/assets/ac7d06f4-9611-48f6-95f1-83456d573b97" />
 
 With that done I restarted the management network. After that we can log into the correct IP and see that my hostname is correctly configured as per the deliverable requirements.<br>
-<img width="1272" height="401" alt="{EDD0D6FA-EFAB-4543-8B00-43B3BFA147FD}" src="https://github.com/user-attachments/assets/7008b3f9-ab71-495a-89ab-dc599adaacc2" />
+<img alt="{EDD0D6FA-EFAB-4543-8B00-43B3BFA147FD}" src="https://github.com/user-attachments/assets/7008b3f9-ab71-495a-89ab-dc599adaacc2" />
