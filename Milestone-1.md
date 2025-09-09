@@ -7,6 +7,7 @@ In this lab I had to install ESXi on our SuperMicro server, configure my datasto
 * [[pfSense pf10]]
 * [[mgmt-10]]
 <br>
+
 ## Deliverable 1
 <img width="937" height="746" alt="{6D5066F5-315E-4239-AE65-3770A0ED9F8F}" src="https://github.com/user-attachments/assets/6b50cead-a1aa-4a1b-a03a-4532d6bb039a" />
 
