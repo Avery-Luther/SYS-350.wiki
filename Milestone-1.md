@@ -1,5 +1,6 @@
 In this lab I had to install ESXi on our SuperMicro server, configure my datastores, create a vSwitch, create a PFsense firewall and create a desktop LAN management computer.
 * [[ESXi Installation]]
+* [[ESXi Storage]]
 * [[ESXi Virtual Networking]]
 * [[pfSense pf10]]
 * [[mgmt-10]]
