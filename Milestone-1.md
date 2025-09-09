@@ -3,5 +3,6 @@ In this lab I had to install ESXi on our SuperMicro server, configure my datasto
 * [[ESXi Users]]
 * [[ESXi Storage]]
 * [[ESXi Virtual Networking]]
+* [[ESXi Virtual Machines]]
 * [[pfSense pf10]]
 * [[mgmt-10]]
