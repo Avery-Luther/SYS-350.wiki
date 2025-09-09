@@ -3,6 +3,7 @@
 
 > **ESXi**<br>
 >> [[ESXi Installation]]<br>
+>> [[ESXi-Virtual-Machines]]<br>
 >> [[ESXi Users]]<br>
 >> [[ESXi Storage]]<br>
 >> [[ESXi Virtual Networking]]<br>
