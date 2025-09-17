@@ -1,5 +1,7 @@
 > **Milestones**<br>
->> [[Milestone 1]]<br><br>
+>> [[Milestone 1]]<br>
+>> [[Milestone 2]]<br>
+<br>
 
 > **ESXi**<br>
 >> [[ESXi Installation]]<br>
