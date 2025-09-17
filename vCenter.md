@@ -6,3 +6,10 @@ Insert the VCSA ISO into MGMT1 then run the vcsa-ui-installer/lin64/installer bi
 ## Stage Two
 If you had an error, check the new VM's network interface and ensure that it is on the correct network, then connect to the address specified in a browser. Select the same NTP server as your ESXi host. When configuring your vCenter SSO, do not use your ADDS domain as the domain instead use vsphere.local.
 ## Updates
+Normally to update, you would go to the management interface which is hosted on the vcenter page on tcp port 5480, then go to the update page where you could check for updates. Due to the Broadcom acquisition of VMWare, the domain to pull updates was changed with the only way to secure the new link being to verify the license with Broadcom. Because we are using a trail version of vCenter and ESXi, that means we cannot update them. 
+
+# Configuration
+
+## ADDS Integration
+To allow logins with AD credentials, log into the main vSphere page on port 443 as an admin. Go to the hamburger menu in the top left then to administration. Scroll down to configuration then click Active Directory Domain. Select join AD, then enter the domain admin credentials. Restart the server (System Configuration -> select node -> reboot node), then log back in with the vSphere admin. Now go to to the same administration page, then select Users and Groups then Groups at the top. Select the Administrators group then Add Members. From here change the domain to the AD domain, then add the account that needs elevation. Log out, then you should be able to admister the server with your domain user.<br>
+**Source for ADDS Integration:** https://community.spiceworks.com/t/how-to-connect-vcenter-to-an-active-directory-domain/1014359
