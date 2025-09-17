@@ -1,0 +1,5 @@
+This page I will have all of the new things I learned about ADDS and Windows Server in this class. 
+
+## Creating a Master Image
+After installing the operating system, the most important thing to do before creating a base snapshot is not configuring the root password right off the bat. This is so that if I do need to start from scratch, I don't have to reconfigure a lot of the things that are hard to mess up like installing VMWare tools and timezone settings. Instead, when prompted to change the admin password, run ctr+shift+f3 to leave the OOBE. <br>
+From here I can run sconfig to update the system then change the time zone to EST. Next I ran the [[provided script | https://raw.githubusercontent.com/gmcyber/480share/master/ssh-prep.ps1]] to install ssh and sysprep the system. I did have an issue with the script so I had to restart the system after running the script, then manually run the last line and sysprep commands in that order. After that the system automatically powered off. I took the snapshots and I had my base image.
