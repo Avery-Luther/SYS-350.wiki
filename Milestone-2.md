@@ -14,5 +14,6 @@ The vCenter summary showing all of my VMs from my ESXi installation and the vers
 <img width="1263" height="913" alt="{7D612382-B5C8-4CC9-9AC8-A20B6E1A0B1B}" src="https://github.com/user-attachments/assets/7a94c862-5858-44d3-9c6a-66d91c1dc851" />
 
 ## Deliverable 3
+Logged into vSphere as avery-adm@avery.local <br>
 <img width="1362" height="678" alt="{D02FDCDA-2BBF-4D9B-A466-3CC4D8E2AF29}" src="https://github.com/user-attachments/assets/9a3b9997-a176-44e2-893b-c19d80dc6663" />
 
