@@ -8,3 +8,7 @@ Gateway: 192.168.3.250
 IP: 10.0.17.2<br>
 **NO DHCP**
 ## Host
+Hostname: pf10
+
+# Firewall rules
+To change firewall rules go to Firewall -> Rules in the top bar of the pfSense web configurator. To make a rule, select the interface that you want the rule to apply to, then add. The order of the rules is top to bottom. Make sure to select both save and apply when creating a new rule or changing the order.
