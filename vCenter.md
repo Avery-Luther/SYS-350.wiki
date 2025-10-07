@@ -13,3 +13,19 @@ Normally to update, you would go to the management interface which is hosted on 
 ## ADDS Integration
 To allow logins with AD credentials, log into the main vSphere page on port 443 as an admin. Go to the hamburger menu in the top left then to administration. Scroll down to configuration then click Active Directory Domain. Select join AD, then enter the domain admin credentials. Restart the server (System Configuration -> select node -> reboot node), then log back in with the vSphere admin. Now go to to the same administration page, then select Users and Groups then Groups at the top. Select the Administrators group then Add Members. From here change the domain to the AD domain, then add the account that needs elevation. Log out, then you should be able to admister the server with your domain user.<br>
 **Source for ADDS Integration:** https://community.spiceworks.com/t/how-to-connect-vcenter-to-an-active-directory-domain/1014359
+
+# Deploying VMs
+
+## From Scratch
+
+Select New virtual machine from the actions menu of the server you want to deploy the VM on then fill out the form.
+
+## From OVF/OVAs
+
+From the server you want to deploy from, select deploy an OVF Template then fill out the form. 
+
+## From A Template and Specification
+
+To create a template, create a VM from scratch, select it, go to actions -> templates -> convert to template. From there, got to the hamburger menu -> shortcuts -> VM customization specifications -> New then fill out the form with how you want to template the VMs. <br>
+
+To create a VM from the template, go to actions -> New VM from this template. Fill out the form, make sure to check Customize the operating system and select your specification. 
