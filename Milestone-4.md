@@ -12,6 +12,6 @@ In this milestone, I added three new nested ESXi VMs to my environment, created 
 <img alt="{5C43A150-3DB8-41E5-903B-EEE291D58E2D}" src="https://github.com/user-attachments/assets/bc974209-38b6-4845-9161-895299ebb380" />
 
 # Related Links
-* [[vCenter#deploying-vms | Deploying VMs on vCenter]]
+* [[Deploying VMs on vCenter | vCenter#deploying-vms]]
 * [DNS on Windows Server](https://github.com/Avery-Luther/SYS-255/wiki/Windows-Server-2019#dns)
 
