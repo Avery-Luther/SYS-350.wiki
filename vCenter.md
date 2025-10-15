@@ -29,3 +29,15 @@ From the server you want to deploy from, select deploy an OVF Template then fill
 To create a template, create a VM from scratch, select it, go to actions -> templates -> convert to template. From there, got to the hamburger menu -> shortcuts -> VM customization specifications -> New then fill out the form with how you want to template the VMs. <br>
 
 To create a VM from the template, go to actions -> New VM from this template. Fill out the form, make sure to check Customize the operating system and select your specification. 
+
+# The Managed Object Browser
+The Managed Object Browser (MOB) is a tool within vCenter for finding objects that are accessible via the vCenter API using an SDK like [[Pyvmomi]]. To access it go to your https://vcenterHostName/mob. 
+## Useful Objects
+* `content.about` returns basic information about the server
+* `content.sessionManager.CurrentSession` returns information about your API session
+* `content.rootFolder.childEntity` will return the list of datacenters
+* `datacenter.vmFolder.ChildEntity` where datacenter is one of the datacenters in the list above, will return all of the VM and VM group objects within that datacenter.
+* `vm.name` where vm is one of the vms from the list above will return a VMs name
+* `vm.summary.runtime.powerstate` will return a power state for the VM regardless of if VMware tools is installed
+* `vm.guest` will return objects that utilze VMware tools on the guest.
+* `vm.guest.ipAddress` Returns a VM's IP address. 
