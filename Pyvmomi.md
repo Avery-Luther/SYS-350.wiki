@@ -9,4 +9,4 @@ s.verify_mode = ssl.CERT_NONE
 si = SmartConnect(host=*VCENTERUSERNAME*, user="VCENTER USERNAME*, pwd=passw, sslContext=s)
 print(si.content.about)
 ```
-from here you can use the [[Managed Object Browser | vCenter]] to find useful objects and methods to utilize in your program.
+from here you can use the [[Managed Object Browser | vCenter#the-managed-object-browser]] to find useful objects and methods to utilize in your program.
