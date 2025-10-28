@@ -3,4 +3,4 @@ In this milestone, I was tasked with completely wiping my Super Micro server the
 * [[Installing hyperV | HyperV#Insalling HyperV]]
 * [[Installing WAC | Windows Admin Center (WAC)]]
 * [[pfSense pf10]]
-* [[Managing HyperV VMs | HyperV]]
+* [[Managing HyperV VMs | HyperV#Managing VMs]]
