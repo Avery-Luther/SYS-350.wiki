@@ -1,0 +1,2 @@
+# Installing HyperV
+To install HyperV, open the Server Manager, then open Manage, Add Roles and Features. From here click through the installation wizard selecting Role or feature based installation, the server that you want to install, HyperV in the Server Roles menu and nothing in the features section. Once the installation is complete, restart the system and HyperV can be accessed under the tools section of the Server Manager. 
