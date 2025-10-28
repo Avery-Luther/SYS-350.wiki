@@ -1,6 +1,6 @@
 In this milestone, I was tasked with completely wiping my Super Micro server then installing Windows Server 2019 and HyperV to create a new environment from scratch. I also had to create two VMs, pf10 and a Windows 11 
 # Relevant Pages
-* [[Installing hyperV | HyperV]]
+* [[Installing hyperV | HyperV#Insalling HyperV]]
 * [[Installing WAC | Windows Admin Center (WAC)]]
 * [[pfSense pf10]]
 * [[Managing HyperV VMs | HyperV]]
