@@ -4,7 +4,9 @@
 >> [[Milestone 3]]<br>
 >> [[Milestone 4]]<br>
 >> [[Milestone 5]]<br>
-<br>
+>> [[Milestone 6]]<br>
+>> [[Milestone 7.1]]<br>
+>> [[Milestone 7.2]]<br>
 
 > **ESXi**<br>
 >> [[ESXi Installation]]<br>
