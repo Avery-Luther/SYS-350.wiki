@@ -7,4 +7,4 @@ Welcome to the SYS-350 wiki!
 * [[Milestone 5]]
 * [[Milestone 5.2]]
 * [[Milestone 6]]
-* [[Milestone 7]]
+* [[Milestone 7.1]]
