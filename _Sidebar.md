@@ -7,6 +7,7 @@
 >> [[Milestone 6]]<br>
 >> [[Milestone 7.1]]<br>
 >> [[Milestone 7.2]]<br>
+>> [[Milestone 8]]<br>
 
 > **ESXi**<br>
 >> [[ESXi Installation]]<br>
